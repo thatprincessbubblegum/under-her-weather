@@ -48,6 +48,3 @@ Add `photo: img('name.jpg')` to a person. If a person has no photo, their initia
 ### Fonts and colours
 - The fonts load from Google Fonts in `index.html`: Bodoni Moda, Cormorant Garamond and Italiana.
 - The colours are at the top of `src/styles.css`. They were taken from the moodboard palettes.
-
-## Put it online
-Run `npm run build` and upload the `dist` folder to any static host, such as Netlify, Vercel or GitHub Pages. The site uses `#/text`-style links, so pages never break when you refresh them, and the host doesn't need any extra setup.
